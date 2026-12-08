@@ -20,3 +20,8 @@
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?logo=tryhackme&logoColor=white)
 ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat)
 ![PortSwigger](https://img.shields.io/badge/PortSwigger-FF6633?style=flat)
+![Gobuster](https://img.shields.io/badge/Gobuster-2E7D32)
+![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?logo=virtualbox&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![OSINT](https://img.shields.io/badge/OSINT-4B0082?logo=googlechrome&logoColor=white)
