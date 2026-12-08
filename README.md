@@ -1,11 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rustem Demir</h1>
-<h3 align="center">I am Rustem,I live in Switzerland and I am a Frontend developer.I am working to improve my skills in creating modern websites.My goals are to utilize advanced technologies to create innovative and user-friendly solutions,and developing my own projects and contributing to the Open Source community.Developing projects always gives me pleasure.If you are interested in discussing projects and exploring collaboration opportunities, I would be happy to connect...</h3>
+<h3 align="center">I'm an aspiring **Web Application Penetration Tester** based in Switzerland. I'm learning how web apps break so I can help make them safer, and I'm documenting my progress along the way..If you are interested in discussing projects and exploring collaboration opportunities, I would be happy to connect...</h3>
 
-- 🌱 I’m currently learning **React Frontend Development**
-
-- + I am working on **Html,Css and Javascript**
-
-- 📫 How to reach me **rstmdmr19@gmail.com**
+-  I’m currently learning **Nmap - Burp Suite - OWASP Top 10 - Gobuster - SQLmap - Linux - JavaScript and more ... **
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
